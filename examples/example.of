@@ -1,1 +1,40 @@
+@1 Welcome to Openformat
+A tiny markup language that turns into HTML.
+This line is part of the same paragraph.
 
+@2 Text styles
+This is \\bold\\ and this is \italic\ text.
+
+--
+
+@2 Lists
++ Apples
++ Oranges
++ Bananas
+
+1: First step
+2: Second step
+3: Third step
+
+@2 Links and images
+Visit (the Openformat script)>https://prankapple.is-a.dev/OpenFormat/openformat.js for the source.
+
+*(A random photo)>https://picsum.photos/400/200
+
+(*(Click this image)>https://picsum.photos/200/100)>https://example.com
+
+@2 Table
+[ Feature ] [ Syntax ]
+[ - ] [ - ]
+[ Heading ] [ @1 Hello ]
+[ Bold ] [ \\Hello\\ ]
+[ Italic ] [ \Hello\ ]
+
+@2 Code
+>javascript {
+function greet(name) {
+  return "Hello, " + name + "!";
+}
+} >
+
+@6 The end
