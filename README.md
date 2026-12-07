@@ -7,7 +7,7 @@ A tiny markup language with a single-file JavaScript transpiler that turns it in
 Browser:
 
 ```html
-<script src="openformat.js"></script>
+<script src="http://prankapple.is-a.dev/OpenFormat/openformat.js"></script>
 <script>
   document.body.innerHTML = openformat("@1 Hello\n\\\\world\\\\");
 </script>
@@ -16,7 +16,7 @@ Browser:
 Node:
 
 ```js
-const openformat = require("./openformat.js");
+const openformat = require("http://prankapple.is-a.dev/OpenFormat/openformat.js");
 console.log(openformat("@1 Hello"));
 ```
 
